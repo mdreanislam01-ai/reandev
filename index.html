@@ -3,264 +3,171 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="এমডি রিয়ান ইসলাম — নাগরিকসেবা ও রিভা ক্ষুদ্র ব্যবসায়িক সমবায় সমিতির উদ্যোক্তা, অ্যাপ ডেভেলপার। আমার অ্যাপস: CallerX ও BrowserX³।">
+<meta name="description" content="এমডি রিয়ান ইসলাম — নাগরিকসেবা ও রিভা ক্ষুদ্র ব্যবসায়িক সমবায় সমিতির উদ্যোক্তা। আমার অ্যাপস: CallerX, BrowserX³ ও রিভা মাইক্রো ফাইন্যান্স।">
+<meta name="theme-color" content="#f36b17">
 <title>এমডি রিয়ান ইসলাম — আমার অ্যাপস ও কাজ</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f36b17'/%3E%3Ctext x='32' y='44' font-size='34' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: 'Noto Sans Bengali', 'Hind Siliguri', 'SolaimanLipi', sans-serif;
-    background: #fff7f2;
-    color: #26221f;
-    line-height: 1.7;
-    overflow-x: hidden;
-  }
-  a { text-decoration: none; }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
-
-  /* Header */
-  header {
-    position: sticky; top: 0; z-index: 10;
-    background: rgba(255, 255, 255, 0.96);
-    border-bottom: 1px solid #f0e2d8;
-    backdrop-filter: blur(4px);
-  }
-  .head-in { max-width: 760px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-  .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 19px; color: #26221f; }
-  .logo-mark {
-    width: 38px; height: 38px; border-radius: 11px; flex: none;
-    background: #f36b17; color: #fff;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 21px; font-weight: 700;
-  }
-  nav { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
-  nav a { color: #6b5d54; font-size: 14px; padding: 6px 9px; border-radius: 8px; }
-  nav a:hover { color: #f36b17; background: #fff0e6; }
-
-  /* Hero */
-  .hero {
-    background: linear-gradient(135deg, #f36b17 0%, #e85d04 55%, #c1440e 100%);
-    color: #fff; text-align: center;
-    padding: 52px 16px 56px;
-  }
-  .hero .avatar {
-    width: 92px; height: 92px; margin: 0 auto 16px; border-radius: 50%;
-    background: #fff; color: #f36b17;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 46px; font-weight: 700; line-height: 1;
-    border: 4px solid rgba(255, 255, 255, 0.55);
-  }
-  .hero h1 { font-size: 32px; line-height: 1.35; }
-  .hero .latin { font-size: 15px; letter-spacing: 2px; opacity: 0.9; margin-top: 2px; }
-  .hero p { max-width: 560px; margin: 12px auto 0; font-size: 17px; opacity: 0.96; }
-  .hero-btns { margin-top: 24px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
-  .btn {
-    display: inline-block; padding: 12px 22px; border-radius: 999px;
-    font-size: 16px; font-weight: 700; border: 2px solid transparent;
-  }
-  .btn-white { background: #fff; color: #e85d04; }
-  .btn-outline { background: transparent; color: #fff; border-color: #fff; }
-
-  /* Sections */
-  section { padding: 40px 0 8px; }
-  h2 { font-size: 24px; margin-bottom: 4px; }
-  h2::after {
-    content: ""; display: block; width: 48px; height: 4px;
-    background: #f36b17; border-radius: 4px; margin-top: 6px;
-  }
-  .sec-sub { color: #6b5d54; margin-bottom: 18px; font-size: 15px; }
-
-  .grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
-  @media (min-width: 640px) { .grid { grid-template-columns: 1fr 1fr; } }
-
-  .card {
-    background: #fff; border: 1px solid #f0e2d8; border-radius: 16px;
-    padding: 20px; box-shadow: 0 2px 10px rgba(243, 107, 23, 0.06);
-    display: flex; flex-direction: column;
-  }
-  .card-icon {
-    width: 52px; height: 52px; border-radius: 14px; margin-bottom: 12px;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 26px; font-weight: 700; color: #fff;
-  }
-  .icon-orange { background: #f36b17; }
-  .icon-blue { background: #1d6fd1; }
-  .icon-green { background: #1e8e4a; }
-  .icon-teal { background: #0f766e; }
-  .card h3 { font-size: 20px; line-height: 1.4; }
-  .ver {
-    display: inline-block; font-size: 12px; font-weight: 700; color: #e85d04;
-    background: #fff0e6; border-radius: 999px; padding: 2px 10px; margin-left: 6px;
-    vertical-align: middle;
-  }
-  .card p { color: #4d443d; font-size: 15px; margin: 8px 0 14px; flex: 1; }
-  .card .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
-  .tag {
-    font-size: 13px; background: #f7f1ec; color: #6b5d54;
-    border-radius: 999px; padding: 3px 10px;
-  }
-  .btn-dl {
-    display: block; text-align: center; background: #f36b17; color: #fff;
-    padding: 12px; border-radius: 12px; font-size: 16px; font-weight: 700;
-  }
-  .btn-dl:hover { background: #d95c0e; }
-  .btn-visit {
-    display: block; text-align: center; background: #26221f; color: #fff;
-    padding: 12px; border-radius: 12px; font-size: 16px; font-weight: 700;
-  }
-  .btn-visit:hover { background: #000; }
-  .site-url { font-size: 13px; color: #8a7d73; margin-top: 8px; text-align: center; }
-  .note { font-size: 13px; color: #8a7d73; margin-top: 12px; }
-
-  /* About */
-  .about-box {
-    background: #fff; border: 1px solid #f0e2d8; border-radius: 16px;
-    padding: 22px; box-shadow: 0 2px 10px rgba(243, 107, 23, 0.06);
-  }
-  .about-box p { color: #4d443d; font-size: 16px; }
-
-  /* Contact */
-  .contact-row { display: flex; flex-direction: column; gap: 12px; }
-  @media (min-width: 640px) { .contact-row { flex-direction: row; } }
-  .contact-btn {
-    flex: 1; display: flex; align-items: center; gap: 12px;
-    background: #fff; border: 1px solid #f0e2d8; border-radius: 16px;
-    padding: 16px 18px; color: #26221f;
-    box-shadow: 0 2px 10px rgba(243, 107, 23, 0.06);
-  }
-  .contact-btn:hover { border-color: #f36b17; }
-  .contact-btn .c-ic {
-    width: 46px; height: 46px; border-radius: 50%; flex: none;
-    display: flex; align-items: center; justify-content: center;
-    color: #fff; font-size: 22px; font-weight: 700;
-  }
-  .c-wa { background: #25d366; }
-  .c-tg { background: #229ed9; }
-  .contact-btn b { display: block; font-size: 16px; }
-  .contact-btn span { font-size: 14px; color: #6b5d54; direction: ltr; unicode-bidi: embed; }
-
-  footer {
-    margin-top: 48px; padding: 24px 16px 32px; text-align: center;
-    color: #8a7d73; font-size: 14px; border-top: 1px solid #f0e2d8;
-  }
-  footer .f-domain { color: #f36b17; font-weight: 700; }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:sans-serif;background:#fff7f2;color:#26221f;line-height:1.7;overflow-x:hidden}
+a{text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);border-bottom:1px solid #f0e2d8}
+.head-in{max-width:760px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;color:#26221f}
+.logo-mark{width:38px;height:38px;border-radius:11px;flex:none;background:linear-gradient(135deg,#f36b17,#e85d04);color:#fff;display:flex;align-items:center;justify-content:center;font-size:21px;font-weight:700}
+nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+nav a{color:#6b5d54;font-size:14px;padding:6px 9px;border-radius:8px}
+nav a:hover{color:#f36b17;background:#fff0e6}
+.hero{background:linear-gradient(160deg,#f97b29 0%,#f36b17 45%,#d94f04 100%);color:#fff;text-align:center;padding:54px 16px 0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.1);top:-100px;right:-70px}
+.hero .r-mark{position:absolute;font-size:300px;font-weight:700;line-height:1;color:rgba(255,255,255,.08);right:-30px;bottom:20px;pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.avatar{width:96px;height:96px;margin:0 auto 14px;border-radius:50%;background:#fff;color:#f36b17;display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:700;border:4px solid rgba(255,255,255,.55);box-shadow:0 8px 24px rgba(0,0,0,.22)}
+.hero h1{font-size:32px;line-height:1.35}
+.hero .latin{font-size:14px;letter-spacing:3px;opacity:.92;margin-top:2px}
+.hero p{max-width:560px;margin:12px auto 0;font-size:17px;opacity:.97}
+.hero-btns{margin:24px 0 0;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding-bottom:8px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-size:16px;font-weight:700;border:2px solid transparent}
+.btn-white{background:#fff;color:#e85d04}
+.btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.9)}
+.wave{display:block;width:100%;height:44px;margin-top:26px}
+section{padding:38px 0 6px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;color:#e85d04;background:#fff0e6;border-radius:999px;padding:3px 12px;margin-bottom:8px}
+h2{font-size:24px}
+.sec-sub{color:#6b5d54;margin:4px 0 18px;font-size:15px}
+.shelf{background:#fff;border:1px solid #f0e2d8;border-radius:22px;padding:18px 16px;box-shadow:0 2px 14px rgba(243,107,23,.06)}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border:1px solid #f0e2d8;border-radius:18px;padding:20px;display:flex;flex-direction:column;border-top:4px solid #f36b17}
+.card.c-blue{border-top-color:#1559b8}
+.card.c-green{border-top-color:#157347}
+.card-icon{width:72px;height:72px;border-radius:20px;margin-bottom:12px;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 4px 12px rgba(0,0,0,.16);overflow:hidden}
+.card-icon svg{width:38px;height:38px;display:block}
+.card-icon img{width:100%;height:100%;object-fit:cover;display:block}
+.ic-teal{background:linear-gradient(135deg,#14a08f,#0b6b5e)}
+.card h3{font-size:20px;line-height:1.4}
+.ver{display:inline-block;font-size:12px;font-weight:700;color:#e85d04;background:#fff0e6;border-radius:999px;padding:2px 10px;margin-left:6px;vertical-align:middle}
+.ver-web{color:#0b6b5e;background:#e6f5f1}
+.card p{color:#4d443d;font-size:15px;margin:8px 0 14px;flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.tag{font-size:13px;background:#f7f1ec;color:#6b5d54;border-radius:999px;padding:3px 10px}
+.btn-dl{display:block;text-align:center;background:linear-gradient(135deg,#f97b29,#e85d04);color:#fff;padding:12px;border-radius:12px;font-size:16px;font-weight:700}
+.btn-visit{display:block;text-align:center;background:#26221f;color:#fff;padding:12px;border-radius:12px;font-size:16px;font-weight:700}
+.note{font-size:13px;color:#8a7d73;margin-top:12px}
+.about-box{background:#fff;border:1px solid #f0e2d8;border-radius:18px;padding:22px}
+.about-box p{color:#4d443d;font-size:16px}
+.c-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.cbtn{display:flex;flex-direction:column;align-items:center;gap:8px;background:#fff;border:1px solid #f0e2d8;border-radius:18px;padding:18px 6px 14px;color:#26221f;font-size:14px;font-weight:700}
+.cbtn:hover{border-color:#f36b17}
+.c-ic{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;flex:none}
+.c-ic svg{width:28px;height:28px;display:block}
+.c-ic .fb-f{font-size:30px;font-weight:700;line-height:1;font-family:Arial,sans-serif}
+.c-call{background:#12805c}
+.c-wa{background:#25d366}
+.c-fb{background:#1877f2}
+.c-tg{background:#229ed9}
+footer{margin-top:46px;padding:24px 16px 32px;text-align:center;color:#8a7d73;font-size:14px;border-top:1px solid #f0e2d8}
+@media(prefers-color-scheme:dark){
+body{background:#171110;color:#f3ebe4}
+header{background:rgba(23,17,16,.96);border-bottom-color:#2e241e}
+.logo{color:#f3ebe4}
+nav a{color:#b8a99d}
+nav a:hover{color:#f9a44a;background:#2a201a}
+.sec-sub{color:#b8a99d}
+.eyebrow{background:#3a2415;color:#f9a44a}
+.shelf,.card,.about-box,.cbtn{background:#221a16;border-color:#332820}
+.card p,.about-box p{color:#d8cbc0}
+.tag{background:#2d241e;color:#b8a99d}
+.ver{background:#3a2415;color:#f9a44a}
+.ver-web{background:#123330;color:#5fd3bd}
+.btn-visit{background:#f3ebe4;color:#221a16}
+.cbtn{color:#f3ebe4}
+.note{color:#8a7d73}
+footer{border-top-color:#2e241e}
+}
 </style>
 </head>
 <body>
-
 <header>
-  <div class="head-in">
-    <a class="logo" href="#top"><span class="logo-mark">R</span> রিয়ান</a>
-    <nav>
-      <a href="#apps">অ্যাপস</a>
-      <a href="#sites">ওয়েবসাইট</a>
-      <a href="#about">সম্পর্কে</a>
-      <a href="#contact">যোগাযোগ</a>
-    </nav>
-  </div>
-</header>
-
-<div class="hero" id="top">
-  <div class="avatar">R</div>
-  <h1>এমডি রিয়ান ইসলাম</h1>
-  <div class="latin">MD REAN ISLAM</div>
-  <p>নাগরিকসেবা ও রিভা ক্ষুদ্র ব্যবসায়িক সমবায় সমিতির উদ্যোক্তা — নিজের অ্যাপ বানাই, নিজের কাজ নিজে করি।</p>
-  <div class="hero-btns">
-    <a class="btn btn-white" href="#apps">আমার অ্যাপস দেখুন</a>
-    <a class="btn btn-outline" href="#contact">যোগাযোগ করুন</a>
-  </div>
+<div class="head-in">
+<a class="logo" href="#top"><span class="logo-mark">R</span> রিয়ান</a>
+<nav><a href="#apps">অ্যাপস</a><a href="#sites">ওয়েবসাইট</a><a href="#about">সম্পর্কে</a><a href="#contact">যোগাযোগ</a></nav>
 </div>
-
+</header>
+<div class="hero" id="top">
+<span class="r-mark">R</span>
+<div class="avatar">R</div>
+<h1>এমডি রিয়ান ইসলাম</h1>
+<div class="latin">MD REAN ISLAM</div>
+<p>নাগরিকসেবা ও রিভা ক্ষুদ্র ব্যবসায়িক সমবায় সমিতির উদ্যোক্তা — নিজের অ্যাপ বানাই, নিজের কাজ নিজে করি।</p>
+<div class="hero-btns">
+<a class="btn btn-white" href="#apps">আমার অ্যাপস দেখুন</a>
+<a class="btn btn-outline" href="#contact">যোগাযোগ করুন</a>
+</div>
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,32 C240,64 480,0 720,24 C960,48 1200,16 1440,32 L1440,60 L0,60 Z" fill="#fff7f2"/></svg>
+</div>
 <main class="wrap">
-
-  <section id="apps">
-    <h2>আমার অ্যাপস</h2>
-    <p class="sec-sub">নিজে বানানো অ্যান্ড্রয়েড অ্যাপ — ফ্রি ডাউনলোড করুন।</p>
-    <div class="grid">
-
-      <div class="card">
-        <div class="card-icon icon-orange">C</div>
-        <h3>CallerX <span class="ver">v1.4.2</span></h3>
-        <p>SIP + SIM 1 + SIM 2 — তিন লাইন এক অ্যাপে। একটাই ডায়ালার থেকে SIP কল আর মোবাইল কল, দুটোই করা যায়।</p>
-        <div class="tag-row">
-          <span class="tag">SIP কল</span>
-          <span class="tag">SIM 1 + SIM 2</span>
-          <span class="tag">ডায়ালার</span>
-        </div>
-        <a class="btn-dl" href="https://github.com/mdreanislam01-ai/REAN-SIP/releases/download/callerx-v1.4.2/app-debug.apk">ডাউনলোড করুন (APK)</a>
-      </div>
-
-      <div class="card">
-        <div class="card-icon icon-blue">X³</div>
-        <h3>BrowserX³ <span class="ver">v1.1.0</span></h3>
-        <p>নিজের অ্যান্ড্রয়েড ব্রাউজার — দ্রুত, হালকা আর ব্যক্তিগত। ট্যাব, অ্যাড-ব্লক, প্রাইভেট মোড আর ডার্ক মোড — সবই আছে।</p>
-        <div class="tag-row">
-          <span class="tag">ট্যাব</span>
-          <span class="tag">অ্যাড-ব্লক</span>
-          <span class="tag">প্রাইভেট মোড</span>
-          <span class="tag">ডার্ক মোড</span>
-        </div>
-        <a class="btn-dl" href="https://github.com/mdreanislam01-ai/BrowserX-/releases/latest/download/app-debug.apk">ডাউনলোড করুন (APK)</a>
-      </div>
-
-    </div>
-    <p class="note">APK ডাউনলোড হবে — ইনস্টলের সময় ফোনে "অজানা উৎস থেকে ইনস্টল" (Unknown sources) অনুমতি চাইতে পারে, সেটা দিলেই হবে।</p>
-  </section>
-
-  <section id="sites">
-    <h2>আমার ওয়েবসাইট</h2>
-    <p class="sec-sub">আমার চালানো ওয়েবসাইট দুটি।</p>
-    <div class="grid">
-
-      <div class="card">
-        <div class="card-icon icon-green">ন</div>
-        <h3>নাগরিকসেবা</h3>
-        <p>নাগরিক সেবা পোর্টাল — জন্ম নিবন্ধন, এনআইডি সার্ভার কপিসহ নানা সেবা অনলাইনে।</p>
-        <a class="btn-visit" href="https://www.nagarikseba.com" target="_blank" rel="noopener">ওয়েবসাইট দেখুন</a>
-        <div class="site-url">www.nagarikseba.com</div>
-      </div>
-
-      <div class="card">
-        <div class="card-icon icon-teal">র</div>
-        <h3>রিভা মাইক্রো ফাইন্যান্স</h3>
-        <p>রিভা ক্ষুদ্র ব্যবসায়িক সমবায় সমিতির মাইক্রো ফাইন্যান্স সেবা।</p>
-        <a class="btn-visit" href="https://rmfbd.online" target="_blank" rel="noopener">ওয়েবসাইট দেখুন</a>
-        <div class="site-url">rmfbd.online</div>
-      </div>
-
-    </div>
-  </section>
-
-  <section id="about">
-    <h2>আমার সম্পর্কে</h2>
-    <p class="sec-sub">সংক্ষেপে আমি।</p>
-    <div class="about-box">
-      <p>আমি এমডি রিয়ান ইসলাম, পটুয়াখালী থেকে। ছোট ব্যবসা আর সমবায় নিয়ে কাজ করি — রিভা ক্ষুদ্র ব্যবসায়িক সমবায় সমিতির (RKBSS) উদ্যোক্তা। পাশাপাশি নিজের দরকারে নিজের অ্যাপ বানাই — CallerX আর BrowserX³ তারই ফল। নাগরিকসেবা পোর্টালের মাধ্যমে সাধারণ মানুষের সেবা অনলাইনে পৌঁছে দেওয়াই আমার কাজ।</p>
-    </div>
-  </section>
-
-  <section id="contact">
-    <h2>যোগাযোগ</h2>
-    <p class="sec-sub">কথা বলতে চাইলে WhatsApp বা Telegram-এ লিখুন।</p>
-    <div class="contact-row">
-      <a class="contact-btn" href="https://wa.me/8801318325072" target="_blank" rel="noopener">
-        <span class="c-ic c-wa">W</span>
-        <span><b>WhatsApp</b><span>01318325072</span></span>
-      </a>
-      <a class="contact-btn" href="https://t.me/prince062002" target="_blank" rel="noopener">
-        <span class="c-ic c-tg">T</span>
-        <span><b>Telegram</b><span>@prince062002</span></span>
-      </a>
-    </div>
-  </section>
-
+<section id="apps">
+<span class="eyebrow">আমার কাজ</span>
+<h2>আমার অ্যাপস</h2>
+<p class="sec-sub">নিজে বানানো অ্যাপ — ফ্রি ডাউনলোড আর ব্যবহার করুন।</p>
+<div class="shelf"><div class="grid">
+<div class="card">
+<div class="card-icon ic-teal"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></div>
+<h3>CallerX <span class="ver">v1.4.2</span></h3>
+<p>SIP + SIM 1 + SIM 2 — তিন লাইন এক অ্যাপে। একটাই ডায়ালার থেকে SIP কল আর মোবাইল কল, দুটোই করা যায়।</p>
+<div class="tag-row"><span class="tag">SIP কল</span><span class="tag">SIM 1 + SIM 2</span><span class="tag">ডায়ালার</span></div>
+<a class="btn-dl" href="https://github.com/mdreanislam01-ai/REAN-SIP/releases/download/callerx-v1.4.2/app-debug.apk">ডাউনলোড করুন (APK)</a>
+</div>
+<div class="card c-blue">
+<div class="card-icon"><img src="data:image/jpeg;base64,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" alt="BrowserX³ আইকন"></div>
+<h3>BrowserX³ <span class="ver">v1.1.0</span></h3>
+<p>নিজের অ্যান্ড্রয়েড ব্রাউজার — দ্রুত, হালকা আর ব্যক্তিগত। ট্যাব, অ্যাড-ব্লক, প্রাইভেট মোড আর ডার্ক মোড — সবই আছে।</p>
+<div class="tag-row"><span class="tag">ট্যাব</span><span class="tag">অ্যাড-ব্লক</span><span class="tag">প্রাইভেট মোড</span><span class="tag">ডার্ক মোড</span></div>
+<a class="btn-dl" href="https://github.com/mdreanislam01-ai/BrowserX-/releases/latest/download/app-debug.apk">ডাউনলোড করুন (APK)</a>
+</div>
+<div class="card c-green">
+<div class="card-icon"><img src="data:image/jpeg;base64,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" alt="রিভা মাইক্রো ফাইন্যান্স আইকন"></div>
+<h3>রিভা মাইক্রো ফাইন্যান্স <span class="ver ver-web">ওয়েব অ্যাপ</span></h3>
+<p>রিভা ক্ষুদ্র ব্যবসায়িক সমবায় সমিতির মাইক্রো ফাইন্যান্স সেবা — সদস্যদের হিসাব আর সেবা অনলাইনে।</p>
+<div class="tag-row"><span class="tag">ওয়েব অ্যাপ</span><span class="tag">সমবায়</span><span class="tag">মাইক্রো ফাইন্যান্স</span></div>
+<a class="btn-visit" href="https://rmfbd.online" target="_blank" rel="noopener">অ্যাপ খুলুন</a>
+</div>
+</div></div>
+<p class="note">APK ডাউনলোড হবে — ইনস্টলের সময় ফোনে “অজানা উৎস থেকে ইনস্টল” (Unknown sources) অনুমতি চাইতে পারে, সেটা দিলেই হবে।</p>
+</section>
+<section id="sites">
+<span class="eyebrow">ওয়েব</span>
+<h2>আমার ওয়েবসাইট</h2>
+<p class="sec-sub">আমার চালানো নাগরিক সেবা পোর্টাল।</p>
+<div class="card">
+<div class="card-icon ic-teal" style="background:linear-gradient(135deg,#2aa15c,#157347);font-size:32px;font-weight:700;color:#fff">ন</div>
+<h3>নাগরিকসেবা</h3>
+<p>নাগরিক সেবা পোর্টাল — জন্ম নিবন্ধন, এনআইডি সার্ভার কপিসহ নানা সেবা অনলাইনে।</p>
+<a class="btn-visit" href="https://www.nagarikseba.com" target="_blank" rel="noopener">ওয়েবসাইট দেখুন</a>
+</div>
+</section>
+<section id="about">
+<span class="eyebrow">আমি</span>
+<h2>আমার সম্পর্কে</h2>
+<div class="about-box">
+<p>আমি এমডি রিয়ান ইসলাম, পটুয়াখালী থেকে। ছোট ব্যবসা আর সমবায় নিয়ে কাজ করি — রিভা ক্ষুদ্র ব্যবসায়িক সমবায় সমিতির (RKBSS) উদ্যোক্তা। পাশাপাশি নিজের দরকারে নিজের অ্যাপ বানাই — CallerX আর BrowserX³ তারই ফল। নাগরিকসেবা পোর্টালের মাধ্যমে সাধারণ মানুষের সেবা অনলাইনে পৌঁছে দেওয়াই আমার কাজ।</p>
+</div>
+</section>
+<section id="contact">
+<span class="eyebrow">কথা বলি</span>
+<h2>যোগাযোগ</h2>
+<p class="sec-sub">আইকনে চাপ দিলেই কথা বলা যাবে।</p>
+<div class="c-grid">
+<a class="cbtn" href="tel:09649997742" aria-label="কল করুন"><span class="c-ic c-call"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span>কল</a>
+<a class="cbtn" href="https://wa.me/8801411109007" target="_blank" rel="noopener" aria-label="হোয়াটসঅ্যাপে লিখুন"><span class="c-ic c-wa"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4zm-3.2 4.2c-.2 0-.5.1-.7.3-.2.3-.8.8-.8 1.9s.8 2.1 1 2.3c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.3-.2-.6-.3l-2-.9c-.3-.1-.5-.2-.7.1l-.9 1c-.2.2-.3.2-.6.1a7.6 7.6 0 0 1-2.2-1.4 8.3 8.3 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.5-.6c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg></span>হোয়াটসঅ্যাপ</a>
+<a class="cbtn" href="https://www.facebook.com/share/1FjDc9FBjr/" target="_blank" rel="noopener" aria-label="ফেসবুকে যান"><span class="c-ic c-fb"><span class="fb-f">f</span></span>ফেসবুক</a>
+<a class="cbtn" href="https://t.me/M_Rean_Islam" target="_blank" rel="noopener" aria-label="টেলিগ্রামে লিখুন"><span class="c-ic c-tg"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z"/></svg></span>টেলিগ্রাম</a>
+</div>
+</section>
 </main>
-
-<footer>
-  © ২০২৬ এমডি রিয়ান ইসলাম<br>
-  <span class="f-domain">reandev.2bd.net</span>
-</footer>
-
+<footer>© ২০২৬ এমডি রিয়ান ইসলাম</footer>
 </body>
 </html>
